@@ -1,0 +1,28 @@
+﻿# Dependencies
+desktop/node_modules/
+**/__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local vector store (rebuild with: py Rockwell-Vector-Database.py index)
+rockwell-vector-db/collections/
+rockwell-vector-db/**/chroma*/
+
+# Site knowledge (large prints/L5X) — keep local; use releases or D: backup
+knowledge-corpus/**
+!knowledge-corpus/README.md
+!knowledge-corpus/docs/
+!knowledge-corpus/docs/**
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Electron
+desktop/dist/
+desktop/out/
