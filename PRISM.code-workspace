@@ -1,0 +1,4 @@
+﻿{
+  "folders": [{ "name": "PRISM", "path": "." }],
+  "settings": { "git.openRepositoryInParentFolders": "never" }
+}
